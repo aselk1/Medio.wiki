@@ -6,8 +6,8 @@ Table users {
   email varchar [unique]
   password varchar
   username varchar [unique]
-  firstName varchar
-  lastName varchar
+  first_name varchar
+  last_name varchar
 }
 
 Table stories {
