@@ -1,4 +1,4 @@
-https://github.com/aselk1/Render-Deployment/blob/main/documentation/schema_screenshot.png
+![Schema](https://github.com/aselk1/Render-Deployment/blob/main/documentation/schema_screenshot.png)
 
 
 Table users {
