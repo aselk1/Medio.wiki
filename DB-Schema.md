@@ -1,3 +1,5 @@
+https://github.com/aselk1/Render-Deployment/blob/main/documentation/schema_screenshot.png
+
 
 Table users {
   id integer [primary key]
