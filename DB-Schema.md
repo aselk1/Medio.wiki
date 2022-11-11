@@ -24,12 +24,12 @@ Table comments {
   story_id int [ref: > stories.id]
 }
 
-Table likesComments {
+Table likes_comments {
   user_id int [ref: > users.id]
   comment_id int [ref: > comments.id]
 }
 
-Table likesStories {
+Table likes_stories {
   user_id int [ref: > users.id]
   story_id int [ref: > stories.id]
 }
