@@ -10,7 +10,7 @@
       storyData,
         Comments: {},
     },
-  },
+  "},
   comments: {
     allComments: {
       [commentId] : {
@@ -27,4 +27,4 @@
     },
   likeStory: {},
   likeComment {},
-};
+};js"
