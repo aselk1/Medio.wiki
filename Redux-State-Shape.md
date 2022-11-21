@@ -27,4 +27,4 @@
     },
   likeStory: {},
   likeComment {},
-};js"
+}; ```js"
