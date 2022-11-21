@@ -1,4 +1,4 @@
- session: {
+ ```session: {
     user: {
   },
 },
@@ -27,4 +27,4 @@
     },
   likeStory: {},
   likeComment {},
-}; ```js"
+};
